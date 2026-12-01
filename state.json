@@ -1,18 +1,18 @@
 {
  "d": {
-  "XLB": "Leading",
+  "XLB": "Weakening",
   "XLC": "Leading",
   "XLE": "Lagging",
   "XLF": "Weakening",
   "XLI": "Leading",
   "XLK": "Improving",
-  "XLP": "Leading",
+  "XLP": "Weakening",
   "XLRE": "Weakening",
   "XLU": "Weakening",
   "XLV": "Weakening",
   "XLY": "Weakening"
  },
- "d_date": "2026-11-27",
+ "d_date": "2026-11-30",
  "w": {
   "XLB": "Leading",
   "XLC": "Leading",
