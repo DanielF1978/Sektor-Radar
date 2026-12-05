@@ -1,5 +1,19 @@
 {
  "d": {
+  "XLB": "Leading",
+  "XLC": "Leading",
+  "XLE": "Leading",
+  "XLF": "Weakening",
+  "XLI": "Leading",
+  "XLK": "Improving",
+  "XLP": "Weakening",
+  "XLRE": "Weakening",
+  "XLU": "Weakening",
+  "XLV": "Weakening",
+  "XLY": "Weakening"
+ },
+ "d_date": "2026-12-04",
+ "w": {
   "XLB": "Weakening",
   "XLC": "Leading",
   "XLE": "Improving",
@@ -12,19 +26,5 @@
   "XLV": "Weakening",
   "XLY": "Weakening"
  },
- "d_date": "2026-12-03",
- "w": {
-  "XLB": "Leading",
-  "XLC": "Leading",
-  "XLE": "Lagging",
-  "XLF": "Leading",
-  "XLI": "Leading",
-  "XLK": "Lagging",
-  "XLP": "Leading",
-  "XLRE": "Leading",
-  "XLU": "Leading",
-  "XLV": "Weakening",
-  "XLY": "Leading"
- },
- "w_date": "2026-11-27"
+ "w_date": "2026-12-04"
 }
